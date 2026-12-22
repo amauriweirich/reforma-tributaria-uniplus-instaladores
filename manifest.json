@@ -7,9 +7,9 @@
     "base": "V0074"
   },
   "app": {
-    "versao": "2026.12.21.29",
-    "url": "https://github.com/amauriweirich/reforma-tributaria-uniplus-instaladores/releases/download/app-2026.12.21.29/app.zip",
-    "sha256": "92514869d2e7d8e59e5543a79a6a8a1906d1111fad64837c18b731cde85a8994",
-    "tamanho": 28783899
+    "versao": "2026.12.22.30",
+    "url": "https://github.com/amauriweirich/reforma-tributaria-uniplus-instaladores/releases/download/app-2026.12.22.30/app.zip",
+    "sha256": "a2177111c7962e9438823d5bbacdebef28b0c35e6be8b605e2d3079988b6787f",
+    "tamanho": 28814578
   }
 }
