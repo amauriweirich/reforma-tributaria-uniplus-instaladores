@@ -1,10 +1,10 @@
 {
   "motor": {
-    "versao": "rr1.7.3-sn1.0.2-dan1.0.0",
-    "url": "https://github.com/amauriweirich/reforma-tributaria-uniplus-instaladores/releases/download/motor-rr1.7.3-sn1.0.2-dan1.0.0/motor.zip",
-    "sha256": "c333e144b142c04bc9a5dac8b19c876962dc3e890f5b9f5ce43a419e924170d8",
-    "tamanho": 239774598,
-    "base": "V0074"
+    "versao": "rr1.8.0-sn1.0.3-dan1.0.1",
+    "url": "https://github.com/amauriweirich/reforma-tributaria-uniplus-instaladores/releases/download/motor-rr1.8.0-sn1.0.3-dan1.0.1/motor.zip",
+    "sha256": "9e594156be1a0f92dc6ff92b93cb6a3c6dda0b65f860ab6cf54e7be1bcb6bf6e",
+    "tamanho": 239985144,
+    "base": "V0078"
   },
   "app": {
     "versao": "2026.12.22.30",
